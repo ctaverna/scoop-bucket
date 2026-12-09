@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0-rc1",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ctaverna/repolapse/releases/download/v0.1.0-rc1/repolapse_0.1.0-rc1_windows_amd64.zip",
+            "bin": [
+                "repolapse.exe"
+            ],
+            "hash": "fe6ce9cd71d2060de741740d8ed3c21389ccfb32f729b2e369b4b8b685f42a56"
+        },
+        "arm64": {
+            "url": "https://github.com/ctaverna/repolapse/releases/download/v0.1.0-rc1/repolapse_0.1.0-rc1_windows_arm64.zip",
+            "bin": [
+                "repolapse.exe"
+            ],
+            "hash": "14f227db1e42f8c41f9cb5c8c070bbfa0a3adde25c438747880244feba6dbdce"
+        }
+    },
+    "homepage": "https://github.com/ctaverna/repolapse",
+    "license": "MIT",
+    "description": "Replay the history of any Git repository as a city skyline, in your terminal"
+}
