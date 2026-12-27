@@ -1,22 +1,22 @@
 {
-    "version": "0.5.0",
+    "version": "0.6.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ctaverna/repolapse/releases/download/v0.5.0/repolapse_0.5.0_windows_amd64.zip",
+            "url": "https://github.com/ctaverna/repolapse/releases/download/v0.6.0/repolapse_0.6.0_windows_amd64.zip",
             "bin": [
                 "repolapse.exe"
             ],
-            "hash": "4a6abb8ed7f283c3c5d775add80a4f501e3610869c6c72068ad098af7538bf24"
+            "hash": "fe8bd457f11af4b152cdc196903aa8c63239c2c807caf81f3539ded896e6fd54"
         },
         "arm64": {
-            "url": "https://github.com/ctaverna/repolapse/releases/download/v0.5.0/repolapse_0.5.0_windows_arm64.zip",
+            "url": "https://github.com/ctaverna/repolapse/releases/download/v0.6.0/repolapse_0.6.0_windows_arm64.zip",
             "bin": [
                 "repolapse.exe"
             ],
-            "hash": "bce99cd93cae143be95d6ea0be079a52874578b7437c434c1a7edbde9191af2b"
+            "hash": "0addcefb4f674fc3dfa9dce9062ba7bb551e6d5316d78da46a367b4f1493ede5"
         }
     },
     "homepage": "https://github.com/ctaverna/repolapse",
     "license": "MIT",
-    "description": "Replay the history of any Git repository in your terminal, as a skyline, a treemap or a petri dish"
+    "description": "Replay the history of any Git repository, in your terminal as a city or in your browser as a pixel-art mine"
 }
