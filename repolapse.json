@@ -1,19 +1,19 @@
 {
-    "version": "0.6.0",
+    "version": "0.7.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ctaverna/repolapse/releases/download/v0.6.0/repolapse_0.6.0_windows_amd64.zip",
+            "url": "https://github.com/ctaverna/repolapse/releases/download/v0.7.0/repolapse_0.7.0_windows_amd64.zip",
             "bin": [
                 "repolapse.exe"
             ],
-            "hash": "fe8bd457f11af4b152cdc196903aa8c63239c2c807caf81f3539ded896e6fd54"
+            "hash": "b069ead900632945371f86e1965e46c31e74258ab4cd8cd3320421beb13f6d7b"
         },
         "arm64": {
-            "url": "https://github.com/ctaverna/repolapse/releases/download/v0.6.0/repolapse_0.6.0_windows_arm64.zip",
+            "url": "https://github.com/ctaverna/repolapse/releases/download/v0.7.0/repolapse_0.7.0_windows_arm64.zip",
             "bin": [
                 "repolapse.exe"
             ],
-            "hash": "0addcefb4f674fc3dfa9dce9062ba7bb551e6d5316d78da46a367b4f1493ede5"
+            "hash": "32a86f507f5d48ba68d69c9179c40d654e03f2f89f30421b64787afe97cc144d"
         }
     },
     "homepage": "https://github.com/ctaverna/repolapse",
